@@ -16,10 +16,20 @@ function multiplicar(n1, n2)
     return n1 * n2;
 }
 
-// console.log("La suma de " + num1 + " y " + num2 + " es: " + sumar(num1, num2)); // Imprime 15
-// console.log("La resta de " + num1 + " y " + num2 + " es: " + restar(num1, num2)); // Imprime 5
-// console.log("La multiplicación de " + num1 + " y " + num2 + " es: " + multiplicar(num1, num2)); // Imprime 50
+function dividir(n1, n2)
+{
+    if (n2 === 0) 
+    { 
+        return "Error: División por cero no permitida.";
+    }
+    return n1 / n2;
+}
 
-console.log(`La suma de ${num1} y ${num2} es: ${sumar(num1, num2)}`); // Imprime 15
-console.log(`La resta de ${num1} y ${num2} es: ${restar(num1, num2)}`); // Imprime 5
-console.log(`La multiplicación de ${num1} y ${num2} es: ${multiplicar(num1, num2)}`); // Imprime 50
+//exportar todas las funciones, sintaxis: exports.aliasNombreFuncion = nombreFuncion;
+exports.sumarInt = sumar;
+exports.restar = restar;
+exports.multiplicar = multiplicar;
+exports.dividir = dividir;
+//exportar variables
+exports.n1 = num1;
+exports.n2 = num2;
